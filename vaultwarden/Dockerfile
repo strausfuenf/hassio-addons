@@ -9,7 +9,7 @@ FROM vaultwarden/server:1.38.0 as vaultwarden_src
 ###############################################################################
 # hadolint ignore=DL3006
 
-FROM ghcr.io/hassio-addons/debian-base:9.6.0
+FROM ghcr.io/hassio-addons/debian-base:9.7.0
 # Set shell
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
